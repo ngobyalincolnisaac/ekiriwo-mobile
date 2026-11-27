@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "Pixelfed",
-    "slug": "pixelfed",
+    "name": "Ekiriwo",
+    "slug": "ekiriwo",
     "version": "1.8.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "scheme": "pixelfed",
+    "scheme": "ekiriwo",
     "userInterfaceStyle": "automatic",
     "splash": {
       "image": "./assets/adaptive-icon.png",
@@ -27,11 +27,11 @@
       "newArchEnabled": true,
       "userInterfaceStyle": "automatic",
       "supportsTablet": true,
-      "bundleIdentifier": "com.pixelfed",
+      "bundleIdentifier": "com.wigowigo.ekiriwo",
       "infoPlist": {
         "NSCameraUsageDescription": "$(PRODUCT_NAME) needs access to your Camera.",
         "NSMicrophoneUsageDescription": "$(PRODUCT_NAME) needs access to your Microphone.",
-        "NSLocationWhenInUseUsageDescription": "Pixelfed may use your location to provide location-based features or improve user experience."
+        "NSLocationWhenInUseUsageDescription": "Ekiriwo may use your location to provide location-based features or improve user experience."
       }
     },
     "android": {
@@ -41,7 +41,7 @@
       },
       "newArchEnabled": true,
       "icon": "./assets/icon.png",
-      "package": "com.pixelfed",
+      "package": "com.wigowigo.ekiriwo",
       "permissions": [
         "android.permission.RECORD_AUDIO",
         "android.permission.CAMERA",
@@ -82,9 +82,9 @@
       [
         "react-native-vision-camera",
         {
-          "cameraPermissionText": "Pixelfed needs camera access so you can take photos and share them on your Pixelfed timeline. This allows you to capture and post new pictures directly through the app.",
+          "cameraPermissionText": "Ekiriwo needs camera access so you can take photos and share them on your Ekiriwo timeline. This allows you to capture and post new pictures directly through the app.",
           "enableMicrophonePermission": true,
-          "microphonePermissionText": "Pixelfed needs microphone access to allow you to record and add sound to your video posts on Pixelfed. This enables you to capture videos with audio when sharing moments with your followers."
+          "microphonePermissionText": "Ekiriwo needs microphone access to allow you to record and add sound to your video posts on Ekiwiwo. This enables you to capture videos with audio when sharing moments with your followers."
         }
       ],
       [
