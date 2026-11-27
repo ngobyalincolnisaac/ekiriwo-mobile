@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "609677078861",
+    "project_id": "wigowigo-50e4b",
+    "storage_bucket": "wigowigo-50e4b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:609677078861:android:ccd200fe28911ece090704",
+        "android_client_info": {
+          "package_name": "co.median.android.abbayyo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "609677078861-l7jh6vscf17tjpk4bi5k2fh7prqgetnm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfpAnSyTeCVyEsnVIiFD2KXG9hts-zcXU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "609677078861-l7jh6vscf17tjpk4bi5k2fh7prqgetnm.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:609677078861:android:38c00db1888d9855090704",
+        "android_client_info": {
+          "package_name": "com.wigowigo.ekiriwo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "609677078861-l7jh6vscf17tjpk4bi5k2fh7prqgetnm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfpAnSyTeCVyEsnVIiFD2KXG9hts-zcXU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "609677078861-l7jh6vscf17tjpk4bi5k2fh7prqgetnm.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
